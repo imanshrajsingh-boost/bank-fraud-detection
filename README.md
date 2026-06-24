@@ -5,7 +5,7 @@ An end-to-end Machine Learning pipeline developed to detect fraudulent bank tran
 ---
 
 ## 🚀 Live Demo
-🔗 **[Live Streamlit App Link](https://share.streamlit.io/)** 
+🔗 **[Live Streamlit App Link][(https://share.streamlit.io/)](https://bank-fraud-detection-in-xgboost.streamlit.app/)** 
 
 ## 📊 Project Overview & Dataset Nature
 
